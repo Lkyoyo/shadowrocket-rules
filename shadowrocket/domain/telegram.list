@@ -1,0 +1,25 @@
+# Shadowrocket DOMAIN-SET
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.list
+# Updated: 2026-12-06T16:41:16Z
+# Count: 21
+.cdn-telegram.org
+.comments.app
+.contest.com
+.fragment.com
+.graph.org
+.quiz.directory
+.t.me
+.tdesktop.com
+.telega.one
+.telegra.ph
+.telegram-cdn.org
+.telegram.dog
+.telegram.me
+.telegram.org
+.telegram.space
+.telesco.pe
+.tg.dev
+.ton.org
+.toncenter.com
+.tx.me
+.usercontent.dev
