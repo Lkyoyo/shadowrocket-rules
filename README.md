@@ -9,8 +9,8 @@
 ├── .github/workflows/sync-shadowrocket.yml  # 每日自动同步工作流
 ├── scripts/sync_shadowrocket.py             # 规则拉取、转换与校验脚本
 └── shadowrocket/
-    ├── domain/                              # 13 个 DOMAIN-SET 域名规则集
-    └── ip/                                  # 6 个 RULE-SET IP CIDR 规则集
+    ├── domain/                              # 14 个 DOMAIN-SET 域名规则集
+    └── ip/                                  # 5 个 RULE-SET IP CIDR 规则集
 ```
 
 ## 自动同步与校验
@@ -23,7 +23,7 @@
 
 ## 订阅地址清单
 
-### DOMAIN-SET（`shadowrocket/domain/`，共 13 个）
+### DOMAIN-SET（`shadowrocket/domain/`，共 14 个）
 
 | 规则文件 | 上游来源 | Raw 订阅地址 |
 | --- | --- | --- |
@@ -33,6 +33,7 @@
 | `scholar-noncn.list` | `geosite/category-scholar-!cn` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/domain/scholar-noncn.list` |
 | `ai-noncn.list` | `geosite/category-ai-!cn` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/domain/ai-noncn.list` |
 | `apple.list` | `geosite/apple` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/domain/apple.list` |
+| `youtube.list` | `geosite/youtube` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/domain/youtube.list` |
 | `google.list` | `geosite/google` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/domain/google.list` |
 | `meta.list` | `geosite/meta` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/domain/meta.list` |
 | `paypal.list` | `geosite/paypal` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/domain/paypal.list` |
@@ -41,7 +42,7 @@
 | `x.list` | `geosite/x` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/domain/x.list` |
 | `microsoft.list` | `geosite/microsoft` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/domain/microsoft.list` |
 
-### RULE-SET（`shadowrocket/ip/`，共 6 个）
+### RULE-SET（`shadowrocket/ip/`，共 5 个）
 
 | 规则文件 | 上游来源 | Raw 订阅地址 |
 | --- | --- | --- |
@@ -50,4 +51,3 @@
 | `telegram.list` | `geoip/telegram` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/ip/telegram.list` |
 | `google.list` | `geoip/google` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/ip/google.list` |
 | `cloudflare.list` | `geoip/cloudflare` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/ip/cloudflare.list` |
-| `facebook.list` | `geoip/facebook` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/ip/facebook.list` |
