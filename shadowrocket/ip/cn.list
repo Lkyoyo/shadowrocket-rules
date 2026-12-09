@@ -1,6 +1,6 @@
 # Shadowrocket RULE-SET
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.list
-# Updated: 2026-12-08T13:01:45Z
+# Updated: 2026-12-09T14:36:58Z
 # Count: 5402
 IP-CIDR,1.1.8.0/24,no-resolve
 IP-CIDR,1.2.4.0/24,no-resolve
