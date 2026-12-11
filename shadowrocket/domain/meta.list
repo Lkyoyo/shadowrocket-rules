@@ -1,15 +1,11 @@
 # Shadowrocket DOMAIN-SET
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.list
-# Updated: 2026-12-11T09:21:29Z
+# Updated: 2026-12-11T17:55:58Z
 # Count: 557
 fbcdn-a.akamaihd.net
 developers.facebook.com
 .atmeta.com
 .meta.com
-.fbmessenger.com
-.m.me
-.messenger.com
-.nbabot.net
 .llama.com
 .meta.ai
 .metaaiusercontent.com
@@ -554,6 +550,10 @@ developers.facebook.com
 .onlineinstagram.com
 .web-instagram.net
 .wwwinstagram.com
+.fbmessenger.com
+.m.me
+.messenger.com
+.nbabot.net
 .analytics.facebook.com
 .facebookads.com
 .pixel.facebook.com
