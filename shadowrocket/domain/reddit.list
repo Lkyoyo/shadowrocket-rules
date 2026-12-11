@@ -1,0 +1,16 @@
+# Shadowrocket DOMAIN-SET
+# Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/reddit.list
+# Updated: 2026-12-11T09:21:29Z
+# Count: 12
+.redd.it
+.reddit.com
+.redditblog.com
+.reddithelp.com
+.redditinc.com
+.redditmail.com
+.redditmedia.com
+.redditspace.com
+.redditstatic.com
+.redditstatus.com
+.reddit.app.link
+.reddit.map.fastly.net
