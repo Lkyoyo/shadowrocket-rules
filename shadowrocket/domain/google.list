@@ -1,6 +1,6 @@
 # Shadowrocket DOMAIN-SET
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.list
-# Updated: 2026-12-13T15:38:31Z
+# Updated: 2026-12-13T15:50:24Z
 # Count: 1085
 google-ohttp-relay-safebrowsing.fastly-edge.com
 firebase.googleapis.com
