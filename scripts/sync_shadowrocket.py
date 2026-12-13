@@ -44,6 +44,8 @@ DOMAIN_SPECS: tuple[tuple[str, str], ...] = (
     ("paypal", "paypal.list"),
     ("cloudflare", "cloudflare.list"),
     ("reddit", "reddit.list"),
+    ("category-ecommerce", "category-ecommerce.list"),
+    ("stripe", "stripe.list"),
     ("telegram", "telegram.list"),
     ("x", "x.list"),
     ("microsoft", "microsoft.list"),
@@ -61,6 +63,8 @@ SAMPLE_DOMAIN_ASSERTIONS: dict[str, tuple[str, ...]] = {
     "cn.list": (".amemv.com", ".douyinpic.com", ".xiaohongshu.com"),
     "ai-noncn.list": (".openai.com", ".claude.ai"),
     "reddit.list": (".reddit.com", ".redd.it"),
+    "category-ecommerce.list": (".walmart.com", ".ebay.com", ".costco.com"),
+    "stripe.list": (".stripe.com", ".stripecdn.com"),
 }
 
 
@@ -99,7 +103,7 @@ class SyncResult:
 
 
 def build_targets() -> tuple[RuleTarget, ...]:
-    """Build the complete ordered list of 15 domain and 5 IP rule targets."""
+    """Build the complete ordered list of 17 domain and 5 IP rule targets."""
     domain_targets = tuple(
         RuleTarget(kind="domain", upstream_name=src, output_filename=dst)
         for src, dst in DOMAIN_SPECS

@@ -9,7 +9,7 @@
 ├── .github/workflows/sync-shadowrocket.yml  # 每日自动同步工作流
 ├── scripts/sync_shadowrocket.py             # 规则拉取、转换与校验脚本
 └── shadowrocket/
-    ├── domain/                              # 15 个 DOMAIN-SET 域名规则集
+    ├── domain/                              # 17 个 DOMAIN-SET 域名规则集
     └── ip/                                  # 5 个 RULE-SET IP CIDR 规则集
 ```
 
@@ -23,7 +23,7 @@
 
 ## 订阅地址清单
 
-### DOMAIN-SET（`shadowrocket/domain/`，共 15 个）
+### DOMAIN-SET（`shadowrocket/domain/`，共 17 个）
 
 | 规则文件 | 上游来源 | Raw 订阅地址 |
 | --- | --- | --- |
@@ -39,6 +39,8 @@
 | `paypal.list` | `geosite/paypal` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/domain/paypal.list` |
 | `cloudflare.list` | `geosite/cloudflare` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/domain/cloudflare.list` |
 | `reddit.list` | `geosite/reddit` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/domain/reddit.list` |
+| `category-ecommerce.list` | `geosite/category-ecommerce` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/domain/category-ecommerce.list` |
+| `stripe.list` | `geosite/stripe` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/domain/stripe.list` |
 | `telegram.list` | `geosite/telegram` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/domain/telegram.list` |
 | `x.list` | `geosite/x` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/domain/x.list` |
 | `microsoft.list` | `geosite/microsoft` | `https://raw.githubusercontent.com/Lkyoyo/shadowrocket-rules/main/shadowrocket/domain/microsoft.list` |
