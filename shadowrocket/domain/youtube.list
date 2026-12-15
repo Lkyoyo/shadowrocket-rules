@@ -1,14 +1,15 @@
 # Shadowrocket DOMAIN-SET
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.list
-# Updated: 2026-12-14T17:09:54Z
-# Count: 178
+# Updated: 2026-12-15T21:29:51Z
+# Count: 179
 yt3.googleusercontent.com
 .youtube
-.youtube.ru
-.youtube.iq
+.youtube.sa
+.youtube.by
 .ytimg.com
 .withyoutube.com
 .youtu.be
+.youtube-3rd-party.com
 .youtube-nocookie.com
 .yt.be
 .youtube.ae
@@ -21,7 +22,7 @@ yt3.googleusercontent.com
 .youtube.bg
 .youtube.bh
 .youtube.bo
-.youtube.by
+.youtube.rs
 .youtube.ca
 .youtube.cat
 .youtube.ch
@@ -37,7 +38,7 @@ yt3.googleusercontent.com
 .youtubeeducation.com
 .youtube.vn
 .youtube.uy
-.youtube.ug
+.youtube.ru
 .youtube.ua
 .youtube.tv
 .youtube.tn
@@ -50,11 +51,11 @@ yt3.googleusercontent.com
 .youtube.si
 .youtube.sg
 .youtube.se
-.youtube.sa
 .youtube.ee
+.youtube.ug
 .googlevideo.com
+.youtube.lk
 .youtube.qa
-.youtube.rs
 .youtube.pt
 .youtube.pr
 .youtube.pl
@@ -77,7 +78,7 @@ yt3.googleusercontent.com
 .youtube.lv
 .youtube.lu
 .youtube.lt
-.youtube.lk
+.youtube.ro
 .youtube.la
 .youtube.kz
 .youtube.kr
@@ -85,7 +86,7 @@ yt3.googleusercontent.com
 .youtube.jo
 .youtube.it
 .youtube.is
-.youtube.ro
+.youtube.iq
 .youtube.in
 .youtube.ie
 .youtube.hu
