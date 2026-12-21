@@ -1,6 +1,6 @@
 # Shadowrocket DOMAIN-SET
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.list
-# Updated: 2026-12-20T07:51:13Z
+# Updated: 2026-12-21T08:42:06Z
 # Count: 245
 venmo.s3.amazonaws.com
 .account-paypal.info
