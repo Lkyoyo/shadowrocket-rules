@@ -1,11 +1,36 @@
 # Shadowrocket DOMAIN-SET
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/meta.list
-# Updated: 2026-12-21T08:42:06Z
+# Updated: 2026-12-22T08:41:50Z
 # Count: 557
 fbcdn-a.akamaihd.net
 developers.facebook.com
 .atmeta.com
 .meta.com
+.llama.com
+.meta.ai
+.metaaiusercontent.com
+.metaaivm.com
+.muse.ai
+.vibes.ai
+.binoculus.com
+.buyoculus.com
+.ocul.us
+.oculus-china.com
+.oculus.com
+.oculus2014.com
+.oculus3d.com
+.oculusblog.com
+.oculusbrand.com
+.oculuscasino.net
+.oculuscdn.com
+.oculusconnect.com
+.oculusdiving.com
+.oculusforbusiness.com
+.oculusrift.com
+.oculusvr.com
+.powersunitedvr.com
+.threads.com
+.threads.net
 .wa.me
 .whatsapp-plus.info
 .whatsapp-plus.me
@@ -529,31 +554,6 @@ developers.facebook.com
 .m.me
 .messenger.com
 .nbabot.net
-.llama.com
-.meta.ai
-.metaaiusercontent.com
-.metaaivm.com
-.muse.ai
-.vibes.ai
-.binoculus.com
-.buyoculus.com
-.ocul.us
-.oculus-china.com
-.oculus.com
-.oculus2014.com
-.oculus3d.com
-.oculusblog.com
-.oculusbrand.com
-.oculuscasino.net
-.oculuscdn.com
-.oculusconnect.com
-.oculusdiving.com
-.oculusforbusiness.com
-.oculusrift.com
-.oculusvr.com
-.powersunitedvr.com
-.threads.com
-.threads.net
 .analytics.facebook.com
 .facebookads.com
 .pixel.facebook.com

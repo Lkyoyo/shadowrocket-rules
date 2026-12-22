@@ -1,6 +1,6 @@
 # Shadowrocket RULE-SET
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cloudflare.list
-# Updated: 2026-12-21T08:42:06Z
+# Updated: 2026-12-22T08:41:50Z
 # Count: 910
 IP-CIDR,1.0.0.0/24,no-resolve
 IP-CIDR,1.1.1.0/24,no-resolve
