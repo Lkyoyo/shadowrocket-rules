@@ -1,6 +1,6 @@
 # Shadowrocket DOMAIN-SET
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/stripe.list
-# Updated: 2026-12-23T08:37:27Z
+# Updated: 2026-12-24T08:38:03Z
 # Count: 8
 .link.com
 .stripe-terminal-local-reader.net
