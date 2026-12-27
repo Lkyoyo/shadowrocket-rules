@@ -1,6 +1,6 @@
 # Shadowrocket DOMAIN-SET
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.list
-# Updated: 2026-12-25T08:50:33Z
+# Updated: 2026-12-27T08:35:17Z
 # Count: 245
 .account-paypal.info
 .account-paypal.net
