@@ -1,7 +1,7 @@
 # Shadowrocket DOMAIN-SET
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.list
-# Updated: 2026-12-28T09:37:25Z
-# Count: 916
+# Updated: 2026-12-29T09:21:42Z
+# Count: 917
 .1rx.io
 .2mdn-cn.net
 .2mdn.net
@@ -859,6 +859,7 @@ metrika.kontur.ru
 new-adv.ozon.ru
 o207216.ingest.sentry.io
 o207216.ingest.us.sentry.io
+o30969.ingest.us.sentry.io
 o33249.ingest.sentry.io
 o33249.ingest.us.sentry.io
 o4504926511693824.ingest.sentry.io
