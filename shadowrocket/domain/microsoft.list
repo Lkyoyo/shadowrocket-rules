@@ -1,7 +1,7 @@
 # Shadowrocket DOMAIN-SET
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.list
-# Updated: 2026-12-29T09:21:42Z
-# Count: 713
+# Updated: 2026-12-30T09:11:08Z
+# Count: 714
 .1drv.com
 .1drv.ms
 .21vbc.com
@@ -18,6 +18,7 @@
 .apihub-internal.cn
 .apisof.net
 .appcenter.ms
+.applicationinsights.azure.com
 .applicationinsights.io
 .applicationinsights.net
 .appserviceenvironment.cn
@@ -91,6 +92,7 @@
 .azurecosmosdb.net
 .azurecr-test.cn
 .azurecr.cn
+.azurecr.io
 .azuredatabricks.net
 .azuredevopslaunch.com
 .azuredigitaltwin.com
@@ -250,9 +252,9 @@
 .ie8.co
 .ie9.com
 .imaginecup.pl
-.in.applicationinsights.azure.com
 .ingads.com
 .insiderdevtour.com
+.int-azure-api.net
 .internetexplorer.co
 .internetexplorer.com
 .intunewiki.com
@@ -604,6 +606,7 @@
 .what-fan.net
 .windows
 .windows-int.net
+.windows-ppe.net
 .windows.com
 .windows.net
 .windows.nl
@@ -656,7 +659,6 @@ collaborateppe.download.prss.microsoft.com
 copilot-telemetry-service.githubusercontent.com
 copilot-telemetry.githubusercontent.com
 ctldl.windowsupdate.com
-dc.applicationinsights.azure.com
 dc.services.visualstudio.com
 developer.microsoft.com
 download.microsoft.com
@@ -677,7 +679,6 @@ itacademy.download.prss.microsoft.com
 itacademyuat.download.prss.microsoft.com
 lex.download.prss.microsoft.com
 lexuat.download.prss.microsoft.com
-live.applicationinsights.azure.com
 mbs.download.prss.microsoft.com
 mpnbenefits.download.prss.microsoft.com
 mpnbenefitsrtl.download.prss.microsoft.com

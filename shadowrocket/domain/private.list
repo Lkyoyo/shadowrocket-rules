@@ -1,6 +1,6 @@
 # Shadowrocket DOMAIN-SET
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.list
-# Updated: 2026-12-29T09:21:42Z
+# Updated: 2026-12-30T09:11:08Z
 # Count: 132
 .1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa
 .10.in-addr.arpa

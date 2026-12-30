@@ -1,7 +1,7 @@
 # Shadowrocket DOMAIN-SET
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/x.list
-# Updated: 2026-12-29T09:21:42Z
-# Count: 29
+# Updated: 2026-12-30T09:11:08Z
+# Count: 30
 .ads-twitter.com
 .cms-twdigitalassets.com
 .grok.com
@@ -30,4 +30,5 @@
 .vine.co
 .x.ai
 .x.com
+ads-api.twitter.com
 o30969.ingest.us.sentry.io

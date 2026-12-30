@@ -1,6 +1,6 @@
 # Shadowrocket RULE-SET
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.list
-# Updated: 2026-12-29T09:21:42Z
+# Updated: 2026-12-30T09:11:08Z
 # Count: 6698
 IP-CIDR,1.179.112.0/21,no-resolve
 IP-CIDR,2.56.250.0/24,no-resolve
