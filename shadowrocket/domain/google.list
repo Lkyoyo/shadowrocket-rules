@@ -1,7 +1,7 @@
 # Shadowrocket DOMAIN-SET
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.list
-# Updated: 2026-12-30T09:11:08Z
-# Count: 984
+# Updated: 2026-12-31T09:10:55Z
+# Count: 986
 .0emm.com
 .1e100.net
 .1ucrs.com
@@ -15,6 +15,7 @@
 .admob-cn.com
 .admob.com
 .ads.youtube.com
+.adsbygoogle.com
 .adsense.com
 .adsensecustomsearchads.com
 .adsenseformobileapps.com
@@ -478,6 +479,7 @@
 .googlefiber.com
 .googlefiber.net
 .googlefinland.com
+.googlegroups.com
 .googlemail.com
 .googlemaps.com
 .googleoptimize-cn.com

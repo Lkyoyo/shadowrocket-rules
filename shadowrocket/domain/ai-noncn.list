@@ -1,7 +1,7 @@
 # Shadowrocket DOMAIN-SET
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ai-!cn.list
-# Updated: 2026-12-30T09:11:08Z
-# Count: 256
+# Updated: 2026-12-31T09:10:55Z
+# Count: 257
 .agentclientprotocol.com
 .ai.dev
 .ai.google.dev
@@ -199,6 +199,7 @@
 .vibes.ai
 .windsurf.build
 .windsurf.com
+.workbuddy.ai
 .x.ai
 .youmind.ai
 .youmind.com

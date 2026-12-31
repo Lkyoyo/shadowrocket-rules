@@ -1,7 +1,7 @@
 # Shadowrocket DOMAIN-SET
 # Source: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/category-ads-all.list
-# Updated: 2026-12-30T09:11:08Z
-# Count: 904
+# Updated: 2026-12-31T09:10:55Z
+# Count: 905
 .1rx.io
 .2mdn-cn.net
 .2mdn.net
@@ -124,6 +124,7 @@
 .ads.yandex
 .ads.youtube.com
 .adsadvisor.io
+.adsbygoogle.com
 .adscdn.baidu.com
 .adsclick.qq.com
 .adse.wsa.ximalaya.com
