@@ -19,7 +19,7 @@ from typing import Callable, Literal
 RuleKind = Literal["domain", "ip"]
 
 UPSTREAM_BASE = "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo"
-DEFAULT_PROXY = "http://127.0.0.1:7897"
+DEFAULT_PROXY = "http://127.0.0.1:7890"
 REQUEST_TIMEOUT_SECONDS = 30
 MAX_FETCH_ATTEMPTS = 3
 MAX_WORKERS = 8
@@ -37,6 +37,7 @@ DOMAIN_SPECS: tuple[tuple[str, str], ...] = (
     ("cn", "cn.list"),
     ("category-scholar-!cn", "scholar-noncn.list"),
     ("category-ai-!cn", "ai-noncn.list"),
+    ("apple-cn", "apple-cn.list"),
     ("apple", "apple.list"),
     ("youtube", "youtube.list"),
     ("google", "google.list"),
@@ -49,6 +50,7 @@ DOMAIN_SPECS: tuple[tuple[str, str], ...] = (
     ("telegram", "telegram.list"),
     ("x", "x.list"),
     ("microsoft", "microsoft.list"),
+    ("geolocation-!cn", "geolocation-noncn.list"),
 )
 
 IP_SPECS: tuple[tuple[str, str], ...] = (
@@ -65,6 +67,8 @@ SAMPLE_DOMAIN_ASSERTIONS: dict[str, tuple[str, ...]] = {
     "reddit.list": (".reddit.com", ".redd.it"),
     "category-ecommerce.list": (".walmart.com", ".ebay.com", ".costco.com"),
     "stripe.list": (".stripe.com", ".stripecdn.com"),
+    "apple-cn.list": ("appldnld.apple.com", "swcdn.apple.com"),
+    "geolocation-noncn.list": (".wikipedia.org", ".discord.com", ".netflix.com"),
 }
 
 
@@ -103,7 +107,7 @@ class SyncResult:
 
 
 def build_targets() -> tuple[RuleTarget, ...]:
-    """Build the complete ordered list of 17 domain and 5 IP rule targets."""
+    """Build the complete ordered list of 19 domain and 5 IP rule targets."""
     domain_targets = tuple(
         RuleTarget(kind="domain", upstream_name=src, output_filename=dst)
         for src, dst in DOMAIN_SPECS
